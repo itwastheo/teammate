@@ -17,3 +17,6 @@ This repository documents my hands-on practice with Git and GitHub.
 
 ## Status
 🚧 In Progress
+
+# additional quest
+This repository is updated regularly as I experiment with new Git workflows and improve my version control habits.
